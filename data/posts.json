@@ -15509,5 +15509,15 @@
     "date_source": "wordpress-api",
     "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/38842",
     "previous_published": "2026-11-23T12:58:59+00:00"
+  },
+  {
+    "url": "https://mehlmanmedical.com/hy-usmle-q-1679-micro/",
+    "title": "HY USMLE Q #1679 – Micro",
+    "qnum": 1679,
+    "content_html": "<p style=\"text-align: center;\"><iframe allowfullscreen=\"allowfullscreen\" height=\"314\" src=\"https://www.youtube.com/embed/188hZay9oeI\" width=\"560\"></iframe></p>\n<p>A 43-year-old man presents to the physician for a 1-week history of fever and chills. He recently came back from a fishing trip with friends in Connecticut. Physical examination shows mild scleral icterus. Serum LDH and unconjugated bilirubin are mildly elevated.</p>\n<p><img alt=\"\" class=\"alignnone wp-image-38885\" data-recalc-dims=\"1\" decoding=\"async\" fetchpriority=\"high\" height=\"232\" sizes=\"(max-width: 285px) 100vw, 285px\" src=\"https://i0.wp.com/mehlmanmedical.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-4.58.28-PM.png?resize=285%2C232&amp;ssl=1\" width=\"285\"/></p>\n<p>Which of the following is the most likely explanation for this patient&rsquo;s findings?</p>\n<p>A)&nbsp;<em>Borrelia burgdorferi</em><br/>\nB) <em>Babesia microti</em><br/>\nC) <em>Ehrlichia chaffeensis</em><br/>\nD) <em>Leishmania donovani</em><br/>\nE)&nbsp;<em>Leptospira interoggans</em></p>",
+    "content_fetched_at": "2026-11-28T20:05:29.156987+00:00",
+    "published": "2026-11-28T12:07:50+00:00",
+    "date_source": "wordpress-api",
+    "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/38884"
   }
 ]
