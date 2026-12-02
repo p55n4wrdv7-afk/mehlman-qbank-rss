@@ -15520,5 +15520,15 @@
     "date_source": "wordpress-api",
     "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/38884",
     "previous_published": "2026-11-28T12:07:50+00:00"
+  },
+  {
+    "url": "https://mehlmanmedical.com/hy-usmle-q-1680-pathology/",
+    "title": "HY USMLE Q #1680 – Pathology",
+    "qnum": 1680,
+    "content_html": "<p style=\"text-align: center;\"><iframe allowfullscreen=\"allowfullscreen\" height=\"314\" src=\"https://www.youtube.com/embed/3kWjbv1m6eE\" width=\"560\"></iframe></p>\n<p>A 15-year-old boy is evaluated in hospital.</p>\n<p><img alt=\"\" class=\"alignnone size-full wp-image-38899\" data-recalc-dims=\"1\" decoding=\"async\" fetchpriority=\"high\" height=\"336\" sizes=\"(max-width: 466px) 100vw, 466px\" src=\"https://i0.wp.com/mehlmanmedical.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-5.16.53-PM.png?resize=466%2C336&amp;ssl=1\" width=\"466\"/></p>\n<p>Which of the following is most likely to be seen in this patient?</p>\n<p>A) Ataxia<br/>\nB) Clear cell carcinoma<br/>\nC) Diastolic murmur<br/>\nD) Hemangioblastoma<br/>\nE) Pancreatic cysts</p>",
+    "content_fetched_at": "2026-12-02T02:35:02.878650+00:00",
+    "published": "2026-12-01T13:21:28+00:00",
+    "date_source": "wordpress-api",
+    "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/38898"
   }
 ]
