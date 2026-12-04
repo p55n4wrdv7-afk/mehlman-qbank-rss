@@ -15531,5 +15531,15 @@
     "date_source": "wordpress-api",
     "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/38898",
     "previous_published": "2026-12-01T13:21:28+00:00"
+  },
+  {
+    "url": "https://mehlmanmedical.com/hy-usmle-q-1681-hematology/",
+    "title": "HY USMLE Q #1681 – Hematology",
+    "qnum": 1681,
+    "content_html": "<p style=\"text-align: center;\"><iframe allowfullscreen=\"allowfullscreen\" height=\"314\" src=\"https://www.youtube.com/embed/bquotmxtEUY\" width=\"560\"></iframe></p>\n<p>A 63-year-old man presents to the physician for a follow-up appointment. A blood smear is shown.</p>\n<p><img alt=\"\" class=\"alignnone wp-image-38904\" data-recalc-dims=\"1\" decoding=\"async\" fetchpriority=\"high\" height=\"331\" sizes=\"(max-width: 402px) 100vw, 402px\" src=\"https://i0.wp.com/mehlmanmedical.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-7.16.33-PM.png?resize=402%2C331&amp;ssl=1\" width=\"402\"/></p>\n<p>Which of the following is most likely to be seen in this patient?</p>\n<p>A) t(15;17)<br/>\nB) Coombs test positivity<br/>\nC) Increased lymphoblasts<br/>\nD) Increased release of leukocytes from bone marrow post-mitotic reserve pool<br/>\nE) Reduced leukocyte ALP</p>",
+    "content_fetched_at": "2026-12-04T07:56:46.981597+00:00",
+    "published": "2026-12-03T12:03:16+00:00",
+    "date_source": "wordpress-api",
+    "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/38903"
   }
 ]
