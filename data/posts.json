@@ -15540,6 +15540,17 @@
     "content_fetched_at": "2026-12-04T07:56:46.981597+00:00",
     "published": "2026-12-03T12:03:16+00:00",
     "date_source": "wordpress-api",
-    "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/38903"
+    "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/38903",
+    "previous_published": "2026-12-03T12:03:16+00:00"
+  },
+  {
+    "url": "https://mehlmanmedical.com/hy-usmle-q-1682-neuro/",
+    "title": "HY USMLE Q #1682 – Neuro",
+    "qnum": 1682,
+    "content_html": "<p style=\"text-align: center;\"><iframe allowfullscreen=\"allowfullscreen\" height=\"314\" src=\"https://www.youtube.com/embed/vkHGIPkvNxg\" width=\"560\"></iframe></p>\n<p>A 69-year-old man is brought to emergency by his wife 1 hour after he developed confusion, double vision, and weakness of the right side of his body.</p>\n<p><img alt=\"\" class=\"alignnone wp-image-38930\" data-recalc-dims=\"1\" decoding=\"async\" fetchpriority=\"high\" height=\"217\" sizes=\"(max-width: 421px) 100vw, 421px\" src=\"https://i0.wp.com/mehlmanmedical.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-7.37.02-PM.png?resize=421%2C217&amp;ssl=1\" width=\"421\"/></p>\n<p>Which of the following is the most likely diagnosis?</p>\n<p>A) Lateral medullary syndrome<br/>\nB) Lateral pontine syndrome<br/>\nC) Locked-in syndrome<br/>\nD) Medial medullary syndrome<br/>\nE) Medial pontine syndrome</p>",
+    "content_fetched_at": "2026-12-04T20:52:23.383875+00:00",
+    "published": "2026-12-04T12:48:54+00:00",
+    "date_source": "wordpress-api",
+    "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/38929"
   }
 ]
