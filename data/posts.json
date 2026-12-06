@@ -15553,5 +15553,15 @@
     "date_source": "wordpress-api",
     "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/38929",
     "previous_published": "2026-12-04T12:48:54+00:00"
+  },
+  {
+    "url": "https://mehlmanmedical.com/hy-usmle-q-1683-psych/",
+    "title": "HY USMLE Q #1683 – Psych",
+    "qnum": 1683,
+    "content_html": "<p style=\"text-align: center;\"><iframe allowfullscreen=\"allowfullscreen\" height=\"314\" src=\"https://www.youtube.com/embed/PRDMMUDCQi4\" width=\"560\"></iframe></p>\n<p>A 35-year-old man is evaluated in hospital 1 day after beginning a new psychotropic medication. He demonstrates marked rigidity of the limbs. Temperature is 98.6 F. He also demonstrates eye muscle spasm where both eyes appear to be looking upwards.</p>\n<p><img alt=\"\" class=\"alignnone wp-image-38942\" data-recalc-dims=\"1\" decoding=\"async\" fetchpriority=\"high\" height=\"161\" sizes=\"(max-width: 444px) 100vw, 444px\" src=\"https://i0.wp.com/mehlmanmedical.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-5.21.23-PM.png?resize=444%2C161&amp;ssl=1\" width=\"444\"/></p>\n<p>Which of the following is the most appropriate pharmacotherapy for this patient?</p>\n<p>A) Benztropine<br/>\nB) Clozapine<br/>\nC) Dantrolene<br/>\nD) Prednisone<br/>\nE) Propranolol</p>",
+    "content_fetched_at": "2026-12-06T12:42:27.895500+00:00",
+    "published": "2026-12-06T11:38:49+00:00",
+    "date_source": "wordpress-api",
+    "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/38941"
   }
 ]
