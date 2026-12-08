@@ -15564,5 +15564,15 @@
     "date_source": "wordpress-api",
     "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/38941",
     "previous_published": "2026-12-06T11:38:49+00:00"
+  },
+  {
+    "url": "https://mehlmanmedical.com/hy-usmle-q-1684-genitourinary/",
+    "title": "HY USMLE Q #1684 – Genitourinary",
+    "qnum": 1684,
+    "content_html": "<p style=\"text-align: center;\"><iframe allowfullscreen=\"allowfullscreen\" height=\"314\" src=\"https://www.youtube.com/embed/QM3jU13oeDY\" width=\"560\"></iframe></p>\n<p>A 12-hour-old boy is evaluated in hospital. He has not voided since birth. He was born at 39 weeks&rsquo; gestation with APGAR scores of 8 and 9. Pregnancy was remarkable for oligohydramnios. An ultrasound is performed. Which of the following is the next best step in management?</p>\n<p>A) CT of the kidneys (contrast)<br/>\nB) CT of the kidneys (non-contrast)<br/>\nC) Retrograde cystourethrogram<br/>\nD) Retrograde urethrogram<br/>\nE) Voiding cystourethrogram</p>",
+    "content_fetched_at": "2026-12-08T18:29:52.095474+00:00",
+    "published": "2026-12-08T12:09:15+00:00",
+    "date_source": "wordpress-api",
+    "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/38969"
   }
 ]
