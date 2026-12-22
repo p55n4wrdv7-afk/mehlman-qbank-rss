@@ -15575,5 +15575,15 @@
     "date_source": "wordpress-api",
     "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/38969",
     "previous_published": "2026-12-08T12:09:15+00:00"
+  },
+  {
+    "url": "https://mehlmanmedical.com/hy-usmle-q-1685-renal/",
+    "title": "HY USMLE Q #1685 – Renal",
+    "qnum": 1685,
+    "content_html": "<p style=\"text-align: center;\"><iframe allowfullscreen=\"allowfullscreen\" height=\"314\" src=\"https://www.youtube.com/embed/Jei8Hm6YWKw\" width=\"560\"></iframe></p>\n<p>A 29-year-old man comes to the physician for a 1-week history of darkening of his urine. He reports no recent illnesses. Dermatologic, ophthalmologic, and ENT examinations are unremarkable. His spirometry pattern shows a decreased FEV1/FVC. He has been smoking 4 cigarettes per day for the past 5 years. His father died of alcoholic cirrhosis. Which of the following is the most likely explanation for this patient&rsquo;s urine?</p>\n<p>A) Acute glomerulonephritis<br/>\nB) Alport syndrome<br/>\nC) Diffuse proliferative glomerulonephritis<br/>\nD) Membranoproliferative glomerulonephritis<br/>\nE) Membranous glomerulonephritis</p>",
+    "content_fetched_at": "2026-12-22T14:04:52.816703+00:00",
+    "published": "2026-12-22T11:28:44+00:00",
+    "date_source": "wordpress-api",
+    "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/39077"
   }
 ]
