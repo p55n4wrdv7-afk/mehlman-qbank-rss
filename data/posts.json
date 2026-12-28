@@ -15586,5 +15586,15 @@
     "date_source": "wordpress-api",
     "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/39077",
     "previous_published": "2026-12-22T11:28:44+00:00"
+  },
+  {
+    "url": "https://mehlmanmedical.com/hy-usmle-q-1686-biochemistry/",
+    "title": "HY USMLE Q #1686 – Biochemistry",
+    "qnum": 1686,
+    "content_html": "<p style=\"text-align: center;\"><iframe allowfullscreen=\"allowfullscreen\" height=\"314\" src=\"https://www.youtube.com/embed/Ly5ippkiCVA\" width=\"560\"></iframe></p>\n<p>A 7-year-old boy is brought to emergency for a 12-hour history of vomiting and worsening confusion. He had a fever, chills, and muscle pain 5 days ago, for which he was treated with over-the-counter medicine by his mom. Physical exam shows lethargy and confusion. The liver edge is palpable. The sclerae are normal. Which of the following is the most likely explanation for this patient&rsquo;s presentation?</p>\n<p>A. Decreased microsomal glucuronidation of bilirubin<br/>\nB. Impaired lysosomal degradation of sphingolipids<br/>\nC. Impaired mitochondrial beta-oxidation of fatty acids<br/>\nD. Impaired peroxisomal oxidation of very-long-chain fatty acids<br/>\nE. Increased hepatic de novo fatty acid synthesis</p>",
+    "content_fetched_at": "2026-12-28T22:29:54.328474+00:00",
+    "published": "2026-12-28T13:47:50+00:00",
+    "date_source": "wordpress-api",
+    "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/39096"
   }
 ]
