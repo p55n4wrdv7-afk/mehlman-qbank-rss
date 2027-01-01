@@ -15597,5 +15597,15 @@
     "date_source": "wordpress-api",
     "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/39096",
     "previous_published": "2026-12-28T13:47:50+00:00"
+  },
+  {
+    "url": "https://mehlmanmedical.com/hy-usmle-q-1687-immuno-derm/",
+    "title": "HY USMLE Q #1687 – Immuno / Derm",
+    "qnum": 1687,
+    "content_html": "<p style=\"text-align: center;\"><iframe allowfullscreen=\"allowfullscreen\" height=\"314\" src=\"https://www.youtube.com/embed/0KnOCyjocRQ\" width=\"560\"></iframe></p>\n<p>A 40-year-old man comes to the physician for a follow-up appointment. He is on the methadone program renewing his prescription. He reports periodic joint pain. Serum complement protein C4 is decreased. Hemoglobin and serum LDH are normal. His forearm is shown.</p>\n<p><img alt=\"\" class=\"alignnone wp-image-39114\" data-recalc-dims=\"1\" decoding=\"async\" fetchpriority=\"high\" height=\"275\" sizes=\"(max-width: 406px) 100vw, 406px\" src=\"https://i0.wp.com/mehlmanmedical.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-0.48.43-PM.png?resize=406%2C275&amp;ssl=1\" width=\"406\"/></p>\n<p>Which of the following is the most likely explanation for this patient&rsquo;s findings?</p>\n<p>A) Cold agglutinin disease<br/>\nB) Cryoglobulinemia<br/>\nC) Dermatitis herpetiformis<br/>\nD) Henoch-Sch&ouml;nlein purpura<br/>\nE) Lichen planus</p>",
+    "content_fetched_at": "2027-01-01T19:53:22.947887+00:00",
+    "published": "2027-01-01T11:25:41+00:00",
+    "date_source": "wordpress-api",
+    "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/39113"
   }
 ]
