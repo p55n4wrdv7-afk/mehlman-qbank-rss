@@ -15606,6 +15606,7 @@
     "content_fetched_at": "2027-01-01T19:53:22.947887+00:00",
     "published": "2027-01-01T11:25:41+00:00",
     "date_source": "wordpress-api",
-    "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/39113"
+    "date_source_url": "https://mehlmanmedical.com/wp-json/wp/v2/posts/39113",
+    "previous_published": "2027-01-01T11:25:41+00:00"
   }
 ]
